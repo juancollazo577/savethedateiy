@@ -1,0 +1,19 @@
+INSTRUCCIONES RAPIDAS PARA PUBLICAR TU PAGINA — I & Y (GRATIS Y SIN LOGIN)
+==========================================================================
+
+1. Abre https://app.netlify.com/drop en tu telefono o computadora.
+2. Arrastra o selecciona este archivo ZIP (o extrae la carpeta y subela).
+   - Netlify detectara automaticamente index.html.
+   - No necesitas instalar nada ni configurar servidores.
+3. En unos segundos te dara un enlace publico (ej: https://algo.netlify.app).
+4. Copia ese enlace y pegalo en WhatsApp.
+   - Tus invitados no necesitaran iniciar sesion ni crear ninguna cuenta.
+   - Ni el titulo ni la vista previa revelan que es un 'Reserva la fecha'
+     ni la fecha/lugar hasta que rompen el sello y abren la carta.
+
+OPCIONAL — VISTA PREVIA CON FOTO DEL SOBRE EN WHATSAPP:
+preview.jpg ahora contiene la portada del sobre sellado dorado (sin spoilers).
+Si deseas que al pegar el enlace en WhatsApp aparezca esa foto,
+abre index.html con un editor de texto, busca 'TU-ENLACE.netlify.app/preview.jpg',
+quita las etiquetas <!-- y --> de esa linea, reemplaza TU-ENLACE por tu dominio real,
+y vuelve a subir el archivo ZIP a Netlify.
